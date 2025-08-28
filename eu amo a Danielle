@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para Danielle, Meu Amor Eterno</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #0a7e4f 0%, #00613b 30%, #8a1538 100%);
+            color: #fff;
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        header {
+            text-align: center;
+            padding: 60px 20px;
+            background: rgba(0, 0, 0, 0.4);
+            border-radius: 15px;
+            margin: 20px 0;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .heart {
+            position: absolute;
+            font-size: 24px;
+            color: rgba(255, 255, 255, 0.3);
+            animation: float 6s ease-in-out infinite;
+        }
+        
+        @keyframes float {
+            0%, 100% { transform: translateY(0) rotate(0deg); }
+            50% { transform: translateY(-20px) rotate(20deg); }
+        }
+        
+        h1 {
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+        }
+        
+        .subtitle {
+            font-size: 1.8rem;
+            margin-bottom: 30px;
+            color: #ffd700;
+        }
+        
+        .love-letter {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            padding: 40px;
+            border-radius: 15px;
+            margin: 40px 0;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+            border: 1px solid rgba(255, 255, 255, 0.18);
+        }
+        
+        .love-letter p {
+            font-size: 1.2rem;
+            margin-bottom: 20px;
+            text-align: justify;
+        }
+        
+        .fluminense-theme {
+            text-align: center;
+            padding: 30px;
+            background: rgba(0, 97, 59, 0.3);
+            border-radius: 15px;
+            margin: 40px 0;
+        }
+        
+        .fluminense-theme h2 {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+            color: #ffd700;
+        }
+        
+        .fluminense-theme p {
+            font-size: 1.3rem;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .photo-gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            margin: 40px 0;
+        }
+        
+        .photo-item {
+            position: relative;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+            transition: transform 0.3s ease;
+            height: 250px;
+        }
+        
+        .photo-item:hover {
+            transform: scale(1.05);
+        }
+        
+        .photo-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+        
+        .photo-caption {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: rgba(0, 0, 0, 0.7);
+            padding: 10px;
+            text-align: center;
+            transform: translateY(100%);
+            transition: transform 0.3s ease;
+        }
+        
+        .photo-item:hover .photo-caption {
+            transform: translateY(0);
+        }
+        
+        .final-declaration {
+            text-align: center;
+            padding: 50px 20px;
+            background: rgba(138, 21, 56, 0.3);
+            border-radius: 15px;
+            margin: 40px 0;
+        }
+        
+        .final-declaration h2 {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+        }
+        
+        .final-declaration p {
+            font-size: 1.4rem;
+            max-width: 800px;
+            margin: 0 auto;
+            font-style: italic;
+        }
+        
+        footer {
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+            border-top: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        
+        .signature {
+            font-family: 'Dancing Script', cursive;
+            font-size: 2.5rem;
+            color: #ffd700;
+            margin-top: 20px;
+        }
+        
+        .special-gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+            margin: 40px 0;
+        }
+        
+        .special-item {
+            border-radius: 10px;
+            overflow: hidden;
+            height: 200px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+            transition: transform 0.3s ease;
+        }
+        
+        .special-item:hover {
+            transform: scale(1.03);
+        }
+        
+        .special-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        @media (max-width: 768px) {
+            h1 { font-size: 2.5rem; }
+            .subtitle { font-size: 1.4rem; }
+            .love-letter { padding: 20px; }
+            .love-letter p { font-size: 1.1rem; }
+            .special-gallery { grid-template-columns: repeat(2, 1fr); }
+        }
+        
+        /* Animações de entrada */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 1s ease, transform 1s ease;
+        }
+        
+        .visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        
+        .gallery-title {
+            text-align: center;
+            font-size: 2.2rem;
+            margin: 40px 0 20px;
+            color: #ffd700;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <!-- Corações flutuantes -->
+            <div class="heart" style="top: 20%; left: 10%; animation-delay: 0s;">❤</div>
+            <div class="heart" style="top: 60%; left: 5%; animation-delay: 2s;">❤</div>
+            <div class="heart" style="top: 30%; right: 10%; animation-delay: 4s;">❤</div>
+            <div class="heart" style="top: 70%; right: 5%; animation-delay: 1s;">❤</div>
+            
+            <h1>Para Danielle, Meu Amor</h1>
+            <p class="subtitle">Cada dia contigo é uma bênção que eu agradeço</p>
+        </header>
+        
+        <section class="love-letter fade-in">
+            <p>Danielle, eu só consigo imaginar meus dias com você. Desde que a gente começou a namorar, eu percebi que minha vida ganhou um sentido diferente. Mesmo com quase dois meses, parece que já vivemos muito mais juntos, porque tudo o que eu penso me leva até você.</p>
+            
+            <p>É como se você estivesse em cada detalhe do meu dia, no meu primeiro pensamento quando acordo e no último antes de dormir. Eu quero você do meu lado em tudo: nos momentos bons, nos ruins, nos simples e nos inesquecíveis.</p>
+            
+            <p>Quero te dar a minha melhor versão, porque você merece tudo o que há de melhor no mundo. Eu te amo com toda minha alma, com tudo que eu tenho, com tudo que eu sou. Não existe nada mais forte do que isso que sinto por você.</p>
+        </section>
+        
+        <h2 class="gallery-title">Nossos Momentos Especiais</h2>
+        
+        <div class="special-gallery">
+            <div class="special-item fade-in">
+                <img src="https://imghost.com.br/S6fCELxkDc2zS2B" alt="Nosso momento especial 1">
+            </div>
+            <div class="special-item fade-in">
+                <img src="https://imghost.com.br/IB3f1vE0o42wbKs" alt="Nosso momento especial 2">
+            </div>
+            <div class="special-item fade-in">
+                <img src="https://imghost.com.br/9Wf0PyAZ4dDT1rN" alt="Nosso momento especial 3">
+            </div>
+            <div class="special-item fade-in">
+                <img src="https://imghost.com.br/ciCLGSQtENi0bji" alt="Nosso momento especial 4">
+            </div>
+            <div class="special-item fade-in">
+                <img src="https://imghost.com.br/tbCTPD95V4NjBtg" alt="Nosso momento especial 5">
+            </div>
+            <div class="special-item fade-in">
+                <img src="https://imghost.com.br/pm7lP1arnzuZB92" alt="Nosso momento especial 6">
+            </div>
+            <div class="special-item fade-in">
+                <img src="https://imghost.com.br/4TPYC1ui2mS0uSv" alt="Nosso momento especial 7">
+            </div>
+            <div class="special-item fade-in">
+                <img src="https://imghost.com.br/KhkisvURZADmiVa" alt="Nosso momento especial 8">
+            </div>
+        </div>
+        
+        <section class="fluminense-theme fade-in">
+            <h2>O Meu Amor por Você e pelo Fluminense</h2>
+            <p>Assim como amo o Fluminense com paixão e dedicação, te amo com toda a força da minha alma. E digo com orgulho que eu te amo mais até do que o Fluminense!</p>
+        </section>
+        
+        <section class="love-letter fade-in">
+            <p>Danielle, eu não quero só estar com você, eu quero construir uma vida ao seu lado. Quero que a gente ria juntos, que a gente vença juntos, que a gente cresça juntos.</p>
+            
+            <p>Quero ser seu refúgio quando tudo lá fora parecer difícil, quero ser o abraço que acalma, a companhia que faz tudo valer a pena. Eu te amo, e esse amor não tem fim.</p>
+            
+            <p>Ele só cresce a cada dia, a cada momento, a cada lembrança sua. Eu vou cuidar de você, vou te respeitar e vou te amar em todos os dias da minha vida.</p>
+        </section>
+        
+        <section class="final-declaration fade-in">
+            <h2>Minha Promessa</h2>
+            <p>Você é o meu maior sonho, o meu presente de Deus, a razão de eu acreditar que tudo vale a pena. E eu nunca vou te deixar esquecer disso: eu amo você, pra sempre. 💚</p>
+        </section>
+        
+        <footer class="fade-in">
+            <p>Este site foi criado com todo o meu amor</p>
+            <p class="signature">Para Danielle</p>
+        </footer>
+    </div>
+
+    <script>
+        // Animação de aparecimento suave ao rolar a página
+        document.addEventListener('DOMContentLoaded', function() {
+            const elements = document.querySelectorAll('.fade-in');
+            
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        setTimeout(() => {
+                            entry.target.classList.add('visible');
+                        }, 100);
+                    }
+                });
+            }, {
+                threshold: 0.1
+            });
+            
+            elements.forEach(element => {
+                observer.observe(element);
+            });
+            
+            // Adiciona alguns corações flutuantes extras
+            for (let i = 0; i < 10; i++) {
+                const heart = document.createElement('div');
+                heart.classList.add('heart');
+                heart.innerHTML = '❤';
+                heart.style.top = Math.random() * 100 + '%';
+                heart.style.left = Math.random() * 100 + '%';
+                heart.style.animationDelay = Math.random() * 6 + 's';
+                heart.style.fontSize = (Math.random() * 20 + 15) + 'px';
+                document.querySelector('header').appendChild(heart);
+            }
+        });
+    </script>
+</body>
+</html>
